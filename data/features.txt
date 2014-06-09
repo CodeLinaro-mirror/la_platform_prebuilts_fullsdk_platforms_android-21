@@ -48,7 +48,7 @@ android.software.home_screen
 android.software.input_methods
 android.software.leanback
 android.software.live_wallpaper
-android.software.managedprofiles
+android.software.managed_profiles
 android.software.print
 android.software.sip
 android.software.sip.voip

@@ -126,6 +126,7 @@ android.net.wifi.p2p.THIS_DEVICE_CHANGED
 android.net.wifi.supplicant.CONNECTION_CHANGE
 android.net.wifi.supplicant.STATE_CHANGE
 android.nfc.action.ADAPTER_STATE_CHANGED
+android.os.action.POWER_SAVE_MODE_CHANGED
 android.provider.Telephony.SIM_FULL
 android.provider.Telephony.SMS_CB_RECEIVED
 android.provider.Telephony.SMS_DELIVER
