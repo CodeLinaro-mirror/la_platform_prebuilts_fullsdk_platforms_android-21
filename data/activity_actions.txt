@@ -30,10 +30,10 @@ android.intent.action.MANAGE_NETWORK_USAGE
 android.intent.action.MEDIA_SEARCH
 android.intent.action.MUSIC_PLAYER
 android.intent.action.OPEN_DOCUMENT
+android.intent.action.OPEN_DOCUMENT_TREE
 android.intent.action.PASTE
 android.intent.action.PICK
 android.intent.action.PICK_ACTIVITY
-android.intent.action.PICK_DIRECTORY
 android.intent.action.POWER_USAGE_SUMMARY
 android.intent.action.RESPOND_VIA_MESSAGE
 android.intent.action.RINGTONE_PICKER
