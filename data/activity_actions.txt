@@ -65,6 +65,7 @@ android.media.action.VIDEO_CAMERA
 android.media.action.VIDEO_CAPTURE
 android.media.action.VIDEO_PLAY_FROM_SEARCH
 android.net.scoring.CHANGE_ACTIVE
+android.net.scoring.CUSTOM_ENABLE
 android.net.wifi.PICK_WIFI_NETWORK
 android.net.wifi.action.REQUEST_SCAN_ALWAYS_AVAILABLE
 android.nfc.action.NDEF_DISCOVERED

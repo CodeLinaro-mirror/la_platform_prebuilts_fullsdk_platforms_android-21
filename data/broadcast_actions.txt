@@ -113,6 +113,7 @@ android.media.action.OPEN_AUDIO_EFFECT_CONTROL_SESSION
 android.net.conn.BACKGROUND_DATA_SETTING_CHANGED
 android.net.conn.CONNECTIVITY_CHANGE
 android.net.nsd.STATE_CHANGED
+android.net.scoring.SCORER_CHANGED
 android.net.scoring.SCORE_NETWORKS
 android.net.wifi.NETWORK_IDS_CHANGED
 android.net.wifi.RSSI_CHANGED
