@@ -1,5 +1,4 @@
 android.app.action.ACTION_PROVISION_MANAGED_PROFILE
-android.app.action.ACTION_SEND_PROVISIONING_VALUES
 android.app.action.ADD_DEVICE_ADMIN
 android.app.action.SET_NEW_PASSWORD
 android.app.action.START_ENCRYPTION

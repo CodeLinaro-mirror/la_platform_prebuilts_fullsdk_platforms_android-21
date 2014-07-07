@@ -111,6 +111,8 @@ android.media.VIBRATE_SETTING_CHANGED
 android.media.action.CLOSE_AUDIO_EFFECT_CONTROL_SESSION
 android.media.action.OPEN_AUDIO_EFFECT_CONTROL_SESSION
 android.net.conn.BACKGROUND_DATA_SETTING_CHANGED
+android.net.conn.CAPTIVE_PORTAL_DETECTED
+android.net.conn.CAPTIVE_PORTAL_SIGN_IN
 android.net.conn.CONNECTIVITY_CHANGE
 android.net.nsd.STATE_CHANGED
 android.net.scoring.SCORER_CHANGED
