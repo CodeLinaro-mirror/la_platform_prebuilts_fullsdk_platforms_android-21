@@ -7,6 +7,7 @@ android.app.action.ACTION_PROFILE_PROVISIONING_COMPLETE
 android.app.action.DEVICE_ADMIN_DISABLED
 android.app.action.DEVICE_ADMIN_DISABLE_REQUESTED
 android.app.action.DEVICE_ADMIN_ENABLED
+android.app.action.NEXT_ALARM_CLOCK_CHANGED
 android.bluetooth.a2dp.profile.action.CONNECTION_STATE_CHANGED
 android.bluetooth.a2dp.profile.action.PLAYING_STATE_CHANGED
 android.bluetooth.adapter.action.CONNECTION_STATE_CHANGED
@@ -33,6 +34,7 @@ android.bluetooth.input.profile.action.CONNECTION_STATE_CHANGED
 android.bluetooth.pan.profile.action.CONNECTION_STATE_CHANGED
 android.hardware.action.NEW_PICTURE
 android.hardware.action.NEW_VIDEO
+android.hardware.hdmi.action.OSD_MESSAGE
 android.hardware.input.action.QUERY_KEYBOARD_LAYOUTS
 android.intent.action.ACTION_POWER_CONNECTED
 android.intent.action.ACTION_POWER_DISCONNECTED

@@ -105,6 +105,7 @@ android.settings.PRIVACY_SETTINGS
 android.settings.QUICK_LAUNCH_SETTINGS
 android.settings.SECURITY_SETTINGS
 android.settings.SETTINGS
+android.settings.SHOW_REGULATORY_INFO
 android.settings.SOUND_SETTINGS
 android.settings.SYNC_SETTINGS
 android.settings.USER_DICTIONARY_SETTINGS
