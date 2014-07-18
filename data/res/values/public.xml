@@ -2233,6 +2233,40 @@
   <public type="attr" name="buttonBarNegativeButtonStyle" />
   <public type="attr" name="popupElevation" />
   <public type="attr" name="actionBarPopupTheme" />
+  <public type="attr" name="multiArch" />
+  <public type="attr" name="touchscreenBlocksFocus" />
+  <public type="attr" name="windowElevation" />
+  <public type="attr" name="launchTaskBehindBackgroundAnimation" />
+  <public type="attr" name="launchTaskBehindSourceAnimation" />
+  <!-- Attribute specified in a restriction entry to denote the type of restriction. -->
+  <public type="attr" name="restrictionType" />
+
+  <public type="attr" name="dateSelectorDayOfWeekBackgroundColor" />
+  <public type="attr" name="dateSelectorDayOfWeekTextAppearance" />
+  <public type="attr" name="dateSelectorBackgroundColor" />
+  <public type="attr" name="dateSelectorMonthTextAppearance" />
+  <public type="attr" name="dateSelectorDayOfMonthTextAppearance" />
+  <public type="attr" name="dateSelectorYearTextAppearance" />
+  <public type="attr" name="dateSelectorYearListItemTextAppearance" />
+  <public type="attr" name="dateSelectorYearListSelectedCircleColor" />
+  <public type="attr" name="calendarTextColor" />
+  <public type="attr" name="recognitionService" />
+
+  <!-- For the TimePicker -->
+  <public type="attr" name="timePickerStyle" />
+  <public type="attr" name="timePickerDialogTheme" />
+  <public type="attr" name="headerTimeTextAppearance" />
+  <public type="attr" name="headerAmPmTextAppearance" />
+  <public type="attr" name="headerSelectedTextColor" />
+  <public type="attr" name="headerBackgroundColor" />
+  <public type="attr" name="numbersTextColor" />
+  <public type="attr" name="numbersBackgroundColor" />
+  <public type="attr" name="numbersSelectorColor" />
+  <public type="attr" name="amPmTextColor" />
+  <public type="attr" name="amPmUnselectedBackgroundColor" />
+  <public type="attr" name="amPmSelectedBackgroundColor" />
+
+  <public type="attr" name="searchKeyphraseRecognitionFlags" />
 
   <public-padding type="dimen" name="l_resource_pad" end="0x01050010" />
 
@@ -2480,6 +2514,8 @@
 
   <public-padding type="interpolator" name="l_resource_pad" end="0x010c0010" />
 
+  <public type="style" name="Theme.Leanback.FormWizard"/>
+
   <!-- An interpolator which accelerates fast but decelerates slowly. -->
   <public type="interpolator" name="fast_out_slow_in" />
   <!-- An interpolator which starts with a peak non-zero velocity and decelerates slowly. -->
@@ -2509,6 +2545,4 @@
   <!-- A transition that moves views in or out of the scene to or from the left edge when
        a view visibility changes. -->
   <public type="transition" name="slide_left"/>
-  <public type="attr" name="multiArch" />
-  <public type="attr" name="touchscreenBlocksFocus" />
 </resources>

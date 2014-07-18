@@ -84,11 +84,13 @@ android.settings.APPLICATION_DEVELOPMENT_SETTINGS
 android.settings.APPLICATION_SETTINGS
 android.settings.BLUETOOTH_SETTINGS
 android.settings.CAPTIONING_SETTINGS
+android.settings.CAST_SETTINGS
 android.settings.DATA_ROAMING_SETTINGS
 android.settings.DATE_SETTINGS
 android.settings.DEVICE_INFO_SETTINGS
 android.settings.DISPLAY_SETTINGS
 android.settings.DREAM_SETTINGS
+android.settings.HOME_SETTINGS
 android.settings.INPUT_METHOD_SETTINGS
 android.settings.INPUT_METHOD_SUBTYPE_SETTINGS
 android.settings.INTERNAL_STORAGE_SETTINGS

@@ -1,0 +1,12 @@
+apply plugin: 'android-library'
+
+android {
+    sourceSets.main {
+        manifest.srcFile 'AndroidManifest.xml'
+        res.srcDirs = ['res']
+    }
+}
+
+dependencies {
+    compile files('libs/android-support-multidex.jar')
+}

@@ -133,12 +133,16 @@ android.net.wifi.supplicant.CONNECTION_CHANGE
 android.net.wifi.supplicant.STATE_CHANGE
 android.nfc.action.ADAPTER_STATE_CHANGED
 android.os.action.POWER_SAVE_MODE_CHANGED
+android.provider.Telephony.MMS_DOWNLOAD
+android.provider.Telephony.MMS_SEND
 android.provider.Telephony.SIM_FULL
 android.provider.Telephony.SMS_CB_RECEIVED
 android.provider.Telephony.SMS_DELIVER
 android.provider.Telephony.SMS_EMERGENCY_CB_RECEIVED
+android.provider.Telephony.SMS_FILTER
 android.provider.Telephony.SMS_RECEIVED
 android.provider.Telephony.SMS_REJECTED
+android.provider.Telephony.SMS_SEND
 android.provider.Telephony.SMS_SERVICE_CATEGORY_PROGRAM_DATA_RECEIVED
 android.provider.Telephony.WAP_PUSH_DELIVER
 android.provider.Telephony.WAP_PUSH_RECEIVED

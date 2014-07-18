@@ -676,20 +676,38 @@
         <!-- The TimePicker style. -->
         <attr name="timePickerStyle" format="reference" />
 
-        <!-- The TimePicker Header background color . -->
-        <attr name="timePickerHeaderBackgroundColor" format="reference" />
-
-        <!-- The TimePicker Header time label text appearance -->
-        <attr name="timePickerHeaderTimeLabelTextAppearance" format="reference" />
-
-        <!-- TimePicker Header am pm label text appearance -->
-        <attr name="timePickerHeaderAmPmLabelTextAppearance" format="reference" />
-
         <!-- The TimePicker dialog theme. -->
         <attr name="timePickerDialogTheme" format="reference" />
 
         <!-- The DatePicker style. -->
         <attr name="datePickerStyle" format="reference" />
+
+        <!-- The DatePicker Header day of week label background color . -->
+        <attr name="datePickerHeaderDayOfWeekLabelBackgroundColor" format="reference" />
+
+        <!-- The DatePicker Header day of week label text appearance -->
+        <attr name="datePickerHeaderDayOfWeekLabelTextAppearance" format="reference" />
+
+        <!-- The DatePicker Header selector background color . -->
+        <attr name="datePickerHeaderSelectorBackgroundColor" format="reference" />
+
+        <!-- The DatePicker Header selector month label text appearance -->
+        <attr name="datePickerHeaderSelectorMonthLabelTextAppearance" format="reference" />
+
+        <!-- The DatePicker Header selector day of month label text appearance -->
+        <attr name="datePickerHeaderSelectorDayOfMonthLabelTextAppearance" format="reference" />
+
+        <!-- The DatePicker Header selector year label text appearance -->
+        <attr name="datePickerHeaderSelectorYearLabelTextAppearance" format="reference" />
+
+        <!-- The DatePicker Header list year label text appearance -->
+        <attr name="datePickerHeaderListYearLabelTextAppearance" format="reference" />
+
+        <!-- DatePicker list year label circle background color -->
+        <attr name="datePickerHeaderListYearLabelCircleBackgroundColor" format="reference" />
+
+        <!-- The DatePicker dialog theme. -->
+        <attr name="datePickerDialogTheme" format="reference" />
 
         <!-- Default ActivityChooserView style. -->
         <attr name="activityChooserViewStyle" format="reference" />
@@ -985,6 +1003,14 @@
 
         <!-- The color applied to framework buttons in their normal state. -->
         <attr name="colorButtonNormal" format="color" />
+
+        <!-- ================== -->
+        <!-- Hardware rendering -->
+        <!-- ================== -->
+        <eat-comment />
+
+        <!-- Reference to the Lighting style. -->
+        <attr name="lightingStyle" format="reference" />
     </declare-styleable>
 
     <!-- **************************************************************** -->
@@ -1818,6 +1844,9 @@
              Activity Transition. Corresponds to
              {@link android.view.Window#setTransitionBackgroundFadeDuration(long)}. -->
         <attr name="windowTransitionBackgroundFadeDuration" />
+
+        <!-- Elevation to use for the window. -->
+        <attr name="windowElevation" format="dimension" />
     </declare-styleable>
 
     <!-- The set of attributes that describe a AlertDialog's theme. -->
@@ -1881,6 +1910,14 @@
         <!--  When opening an activity in a new task, this is the animation that is
               run on the activity of the old task (which is exiting the screen). -->
         <attr name="taskOpenExitAnimation" format="reference" />
+        <!--  When opening an activity in a new task using Intent/FLAG_ACTIVITY_LAUNCH_BEHIND,
+              this is the animation that is run on the activity of the new task (which is
+              entering the screen and then leaving). -->
+        <attr name="launchTaskBehindBackgroundAnimation" format="reference" />
+        <!--  When opening an activity in a new task using Intent.FLAG_ACTIVITY_LAUNCH_BEHIND,
+              this is the animation that is run on the activity of the old task (which is
+              already on the screen and then stays on). -->
+        <attr name="launchTaskBehindSourceAnimation" format="reference" />
         <!--  When closing the last activity of a task, this is the animation that is
               run on the activity of the next task (which is entering the screen). -->
         <attr name="taskCloseEnterAnimation" format="reference" />
@@ -4164,6 +4201,28 @@
         <attr name="maxDate" format="string" />
         <!-- @hide The layout of the date picker. -->
         <attr name="internalLayout" format="reference"  />
+        <!-- @hide The layout of the legacy DatePicker. -->
+        <attr name="legacyLayout" />
+        <!-- @hide Enables or disable the use of the legacy layout for the DatePicker. -->
+        <attr name="legacyMode" />
+        <!-- The background color for the date selector 's day of week of the non legacy DatePicker. -->
+        <attr name="dateSelectorDayOfWeekBackgroundColor" format="color|reference" />
+        <!-- The text color for the date selector's day of week of the non legacy DatePicker. -->
+        <attr name="dateSelectorDayOfWeekTextAppearance" format="reference" />
+        <!-- The background color for the date selector of the non legacy DatePicker. -->
+        <attr name="dateSelectorBackgroundColor" format="color|reference" />
+        <!-- The month's text appearance in the date selector of the non legacy DatePicker. -->
+        <attr name="dateSelectorMonthTextAppearance" format="reference" />
+        <!-- The day of month's text appearance in the date selector of the non legacy DatePicker. -->
+        <attr name="dateSelectorDayOfMonthTextAppearance" format="reference" />
+        <!-- The year's text appearance in the date selector of the non legacy DatePicker. -->
+        <attr name="dateSelectorYearTextAppearance" format="reference" />
+        <!-- The list year's text appearance in the list of the non legacy DatePicker. -->
+        <attr name="dateSelectorYearListItemTextAppearance" format="reference" />
+        <!-- The list year's selected circle color in the list of the non legacy DatePicker. -->
+        <attr name="dateSelectorYearListSelectedCircleColor" format="color|reference" />
+        <!-- The text color list of the calendar of the non legacy DatePicker. -->
+        <attr name="calendarTextColor" format="color|reference" />
     </declare-styleable>
 
     <declare-styleable name="TwoLineListItem">
@@ -4433,32 +4492,33 @@
     </declare-styleable>
 
     <declare-styleable name="TimePicker">
-        <!-- @hide The layout of the time picker. -->
-        <attr name="internalLayout" />
-        <!-- @hide The layout of the legacy time picker. -->
-        <attr name="legacyLayout" format="reference" />
         <!-- @hide Enables or disable the use of the legacy layout for the TimePicker. -->
         <attr name="legacyMode" format="boolean" />
-        <!-- @hide The color when the non legacy TimePicker is disabled. -->
-        <attr name="disabledColor" format="color|reference" />
-        <!-- @hide The color for selected text of the non legacy TimePicker. -->
-        <attr name="headerSelectedTextColor" format="color|reference" />
-        <!-- @hide The color for unselected text of the non legacy TimePicker. -->
-        <attr name="headerUnselectedTextColor" format="color|reference" />
-        <!-- @hide The background color for the header of the non legacy TimePicker. -->
-        <attr name="headerBackgroundColor" format="color|reference" />
-        <!-- @hide The color for the hours/minutes numbers of the non legacy TimePicker. -->
-        <attr name="numbersTextColor" format="color|reference" />
-        <!-- @hide The background color for the hours/minutes numbers of the non legacy TimePicker. -->
-        <attr name="numbersBackgroundColor" format="color|reference" />
-        <!-- @hide The color for the AM/PM selectors of the non legacy TimePicker. -->
-        <attr name="amPmTextColor" format="color|reference" />
-        <!-- @hide The background color for the AM/PM selectors of the non legacy TimePicker when unselected. -->
-        <attr name="amPmUnselectedBackgroundColor" format="color|reference" />
-        <!-- @hide The background color for the AM/PM selectors of the non legacy TimePicker when selected. -->
-        <attr name="amPmSelectedBackgroundColor" format="color|reference" />
-        <!-- @hide The color for the hours/minutes selector of the non legacy TimePicker. -->
-        <attr name="numbersSelectorColor" format="color|reference" />
+        <!-- @hide The layout of the legacy time picker. -->
+        <attr name="legacyLayout" format="reference" />
+        <!-- @hide The layout of the time picker. -->
+        <attr name="internalLayout" />
+        <!-- The text appearance for the AM/PM header of the TimePicker. -->
+        <attr name="headerAmPmTextAppearance" format="reference" />
+        <!-- The text appearance for the time header of the TimePicker. -->
+        <attr name="headerTimeTextAppearance" format="reference" />
+        <!-- The text color for selected time header of the TimePicker. This
+             will override the value from the text appearance. -->
+        <attr name="headerSelectedTextColor" format="color" />
+        <!-- The background color for the header of the TimePicker. -->
+        <attr name="headerBackgroundColor" format="color" />
+        <!-- The color for the hours/minutes numbers of the TimePicker. -->
+        <attr name="numbersTextColor" format="color" />
+        <!-- The background color for the hours/minutes numbers of the TimePicker. -->
+        <attr name="numbersBackgroundColor" format="color" />
+        <!-- The color for the AM/PM selectors of the TimePicker. -->
+        <attr name="amPmTextColor" format="color" />
+        <!-- The background color for the AM/PM selectors of the TimePicker when unselected. -->
+        <attr name="amPmUnselectedBackgroundColor" format="color" />
+        <!-- The background color for the AM/PM selectors of the TimePicker when selected. -->
+        <attr name="amPmSelectedBackgroundColor" format="color" />
+        <!-- The color for the hours/minutes selector of the TimePicker. -->
+        <attr name="numbersSelectorColor" format="color" />
     </declare-styleable>
 
     <!-- ========================= -->
@@ -5025,6 +5085,9 @@
         <!-- When a tint color is set, specifies its Porter-Duff blending mode. The
              default value is src_in, which treats the drawable as an alpha mask. -->
         <attr name="tintMode" />
+        <!-- Indicates if the drawable needs to be mirrored when its layout direction is
+             RTL (right-to-left). -->
+        <attr name="autoMirrored" />
     </declare-styleable>
 
     <!-- Define the virtual size of the drawing surface paths will draw to. -->
@@ -6712,7 +6775,10 @@
          its {@link android.service.voice.VoiceInteractionService#SERVICE_META_DATA} meta-data entry.
          Described here are the attributes that can be included in that tag. -->
     <declare-styleable name="VoiceInteractionService">
+        <!-- The service that hosts active voice interaction sessions. -->
         <attr name="sessionService" format="string" />
+        <!-- The service that provides voice recognition. -->
+        <attr name="recognitionService" format="string" />
         <attr name="settingsActivity" />
     </declare-styleable>
 
@@ -6721,9 +6787,19 @@
          by the enrollment application.
          Described here are the attributes that can be included in that tag. -->
     <declare-styleable name="VoiceEnrollmentApplication">
+        <!-- A globally unique ID for the keyphrase. -->
         <attr name="searchKeyphraseId" format="integer" />
+        <!-- The actual keyphrase/hint text, or empty if not keyphrase dependent. -->
         <attr name="searchKeyphrase" format="string" />
+        <!-- A comma separated list of java locales that are supported for this keyphrase,
+             or empty if not locale dependent. -->
         <attr name="searchKeyphraseSupportedLocales" format="string" />
+        <!-- Flags for supported recognition modes. -->
+        <attr name="searchKeyphraseRecognitionFlags">
+            <flag name="none" value="0" />
+            <flag name="voiceTrigger" value="0x1" />
+            <flag name="userIdentification" value="0x2" />
+        </attr>
     </declare-styleable>
 
     <!-- Attributes used to style the Action Bar. -->
@@ -7140,5 +7216,31 @@
         <attr name="layout_alwaysShow" format="boolean" />
         <attr name="layout_ignoreOffset" format="boolean" />
         <attr name="layout_gravity" />
+    </declare-styleable>
+
+    <!-- @hide -->
+    <declare-styleable name="Lighting">
+        <attr name="lightY" format="dimension" />
+        <attr name="lightZ" format="dimension" />
+        <attr name="lightRadius" format="dimension" />
+        <attr name="ambientShadowAlpha" format="float" />
+        <attr name="spotShadowAlpha" format="float" />
+    </declare-styleable>
+
+    <declare-styleable name="RestrictionEntry">
+        <attr name="key" />
+        <attr name="restrictionType">
+            <enum name="hidden" value="0" />
+            <enum name="bool" value="1" />
+            <enum name="choice" value="2" />
+            <enum name="multi-select" value="4" />
+            <enum name="integer" value="5" />
+            <enum name="string" value="6" />
+        </attr>
+        <attr name="title" />
+        <attr name="description" />
+        <attr name="defaultValue" />
+        <attr name="entries" />
+        <attr name="entryValues" />
     </declare-styleable>
 </resources>

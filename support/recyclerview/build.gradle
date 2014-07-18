@@ -1,0 +1,12 @@
+apply plugin: 'android-library'
+
+android {
+    sourceSets.main {
+        manifest.srcFile 'AndroidManifest.xml'
+    }
+}
+
+dependencies {
+    compile project(':support-v4')
+    compile files('libs/android-support-v7-recyclerview.jar')
+}

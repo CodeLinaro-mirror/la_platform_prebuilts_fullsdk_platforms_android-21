@@ -1,0 +1,14 @@
+apply plugin: 'android-library'
+
+android {
+    sourceSets.main {
+        manifest.srcFile 'AndroidManifest.xml'
+        res.srcDirs = ['res']
+    }
+}
+
+dependencies {
+    compile project(':support-v4')
+    compile project(':support-recyclerview-v7')
+    compile files('libs/android-support-v17-leanback.jar')
+}
