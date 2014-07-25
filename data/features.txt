@@ -21,6 +21,7 @@ android.hardware.location.network
 android.hardware.microphone
 android.hardware.nfc
 android.hardware.nfc.hce
+android.hardware.opengles.aep
 android.hardware.screen.landscape
 android.hardware.screen.portrait
 android.hardware.sensor.accelerometer

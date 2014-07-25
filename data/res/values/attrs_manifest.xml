@@ -212,6 +212,9 @@
         <!-- Additional flag from base permission type: this permission can also
              (optionally) be granted to development applications. -->
         <flag name="development" value="0x20" />
+        <!-- Additional flag from base permission type: this permission is closely
+             associated with an app op for controlling access. -->
+        <flag name="appop" value="0x40" />
     </attr>
 
     <!-- Flags indicating more context for a permission group. -->
@@ -905,7 +908,7 @@
         <enum name="persistRootOnly" value="0" />
         <!-- If this activity forms the root of a task then that task will not be persisted
              across reboots -->
-        <enum name="doNotPersist" value="1" />
+        <enum name="persistNever" value="1" />
         <!-- If this activity forms the root of a task then the task and this activity will
              be persisted across reboots. If the activity above this activity is also
              tagged with the attribute <code>"persist"</code> then it will be persisted as well.
@@ -988,12 +991,10 @@
     <attr name="maxRecents" format="integer" />
 
     <!-- Tasks launched by activities with this attribute will remain in the recent tasks
-         list until the last activity in the task is completed. When that happens the task
-         will be automatically removed from the recent tasks list.
-
-         This attribute is the equivalent of {@link
-         android.content.Intent#FLAG_ACTIVITY_AUTO_REMOVE_FROM_RECENTS
-         Intent.FLAG_ACTIVITY_AUTO_REMOVE_FROM_RECENTS} -->
+         list until the last activity in the task is completed.  When that happens the task
+         will be automatically removed from the recent tasks list.  This overrides the caller's
+         use of {@link android.content.Intent#FLAG_ACTIVITY_RETAIN_IN_RECENTS
+         Intent.FLAG_ACTIVITY_RETAIN_IN_RECENTS} -->
     <attr name="autoRemoveFromRecents" format="boolean" />
 
     <!-- Tasks whose root has this attribute set to true will replace baseIntent with that of the
@@ -1282,6 +1283,19 @@
               not impose a restriction on where the application can be
               installed. -->
         <attr name="required" format="boolean" />
+    </declare-styleable>
+
+    <!-- The <code>feature-group</code> tag specifies
+         a set of one or more <code>uses-feature</code> elements that
+         the application can utilize. An application uses multiple
+         <code>feature-group</code> sets to indicate that it can support
+         different combinations of features.
+
+         <p>This appears as a child tag of the root
+         {@link #AndroidManifest manifest} tag. -->
+    <declare-styleable name="AndroidManifestFeatureGroup">
+        <!-- The human-readable name of the feature group. -->
+        <attr name="label" />
     </declare-styleable>
 
     <!-- The <code>uses-sdk</code> tag describes the SDK features that the
