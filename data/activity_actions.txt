@@ -13,6 +13,7 @@ android.intent.action.BUG_REPORT
 android.intent.action.CALL
 android.intent.action.CALL_BUTTON
 android.intent.action.CHOOSER
+android.intent.action.CONFIRM_DEVICE_CREDENTIAL
 android.intent.action.CREATE_DOCUMENT
 android.intent.action.CREATE_LIVE_FOLDER
 android.intent.action.CREATE_SHORTCUT
@@ -111,6 +112,7 @@ android.settings.SHOW_REGULATORY_INFO
 android.settings.SOUND_SETTINGS
 android.settings.SYNC_SETTINGS
 android.settings.USER_DICTIONARY_SETTINGS
+android.settings.VOICE_CONTROL_AIRPLANE_MODE
 android.settings.WIFI_IP_SETTINGS
 android.settings.WIFI_SETTINGS
 android.settings.WIRELESS_SETTINGS
