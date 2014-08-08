@@ -464,10 +464,22 @@
         <attr name="windowEnterTransition" format="reference"/>
 
         <!-- Reference to a Transition XML resource defining the desired Transition
+             used to move Views out of the scene when the Window is
+             preparing to close. Corresponds to
+             {@link android.view.Window#setReturnTransition(android.transition.Transition)}. -->
+        <attr name="windowReturnTransition" format="reference"/>
+
+        <!-- Reference to a Transition XML resource defining the desired Transition
              used to move Views out of the Window's content Scene when launching a new Activity.
              Corresponds to
              {@link android.view.Window#setExitTransition(android.transition.Transition)}. -->
         <attr name="windowExitTransition" format="reference"/>
+
+        <!-- Reference to a Transition XML resource defining the desired Transition
+             used to move Views in to the scene when returning from a previously-started Activity.
+             Corresponds to
+             {@link android.view.Window#setReenterTransition(android.transition.Transition)}. -->
+        <attr name="windowReenterTransition" format="reference"/>
 
         <!-- Reference to a Transition XML resource defining the desired Transition
              used to move shared elements transferred into the Window's initial content Scene.
@@ -476,11 +488,23 @@
         <attr name="windowSharedElementEnterTransition" format="reference"/>
 
         <!-- Reference to a Transition XML resource defining the desired Transition
+             used to move shared elements transferred back to a calling Activity.
+             Corresponds to {@link android.view.Window#setSharedElementReturnTransition(
+             android.transition.Transition)}. -->
+        <attr name="windowSharedElementReturnTransition" format="reference"/>
+
+        <!-- Reference to a Transition XML resource defining the desired Transition
              used when starting a new Activity to move shared elements prior to transferring
              to the called Activity.
              Corresponds to {@link android.view.Window#setSharedElementExitTransition(
              android.transition.Transition)}. -->
         <attr name="windowSharedElementExitTransition" format="reference"/>
+
+        <!-- Reference to a Transition XML resource defining the desired Transition
+             used for shared elements transferred back to a calling Activity.
+             Corresponds to {@link android.view.Window#setSharedElementReenterTransition(
+             android.transition.Transition)}. -->
+        <attr name="windowSharedElementReenterTransition" format="reference"/>
 
         <!-- Flag indicating whether this Window's transition should overlap with
              the exiting transition of the calling Activity. Corresponds to
@@ -681,30 +705,6 @@
 
         <!-- The DatePicker style. -->
         <attr name="datePickerStyle" format="reference" />
-
-        <!-- The DatePicker Header day of week label background color . -->
-        <attr name="datePickerHeaderDayOfWeekLabelBackgroundColor" format="reference" />
-
-        <!-- The DatePicker Header day of week label text appearance -->
-        <attr name="datePickerHeaderDayOfWeekLabelTextAppearance" format="reference" />
-
-        <!-- The DatePicker Header selector background color . -->
-        <attr name="datePickerHeaderSelectorBackgroundColor" format="reference" />
-
-        <!-- The DatePicker Header selector month label text appearance -->
-        <attr name="datePickerHeaderSelectorMonthLabelTextAppearance" format="reference" />
-
-        <!-- The DatePicker Header selector day of month label text appearance -->
-        <attr name="datePickerHeaderSelectorDayOfMonthLabelTextAppearance" format="reference" />
-
-        <!-- The DatePicker Header selector year label text appearance -->
-        <attr name="datePickerHeaderSelectorYearLabelTextAppearance" format="reference" />
-
-        <!-- The DatePicker Header list year label text appearance -->
-        <attr name="datePickerHeaderListYearLabelTextAppearance" format="reference" />
-
-        <!-- DatePicker list year label circle background color -->
-        <attr name="datePickerHeaderListYearLabelCircleBackgroundColor" format="reference" />
 
         <!-- The DatePicker dialog theme. -->
         <attr name="datePickerDialogTheme" format="reference" />
@@ -1775,29 +1775,53 @@
              or a fraction of the screen size in that dimension. -->
         <attr name="windowFixedHeightMajor" format="dimension|fraction" />
         <attr name="windowOutsetBottom" format="dimension" />
-        <!-- Reference to a TransitionManager XML resource defining the desired Transition
+        <!-- Reference to a Transition XML resource defining the desired Transition
              used to move Views into the initial Window's content Scene. Corresponds to
              {@link android.view.Window#setEnterTransition(android.transition.Transition)}. -->
         <attr name="windowEnterTransition"/>
 
-        <!-- Reference to a TransitionManager XML resource defining the desired Transition
+        <!-- Reference to a Transition XML resource defining the desired Transition
+             used to move Views out of the scene when the Window is
+             preparing to close. Corresponds to
+             {@link android.view.Window#setReturnTransition(android.transition.Transition)}. -->
+        <attr name="windowReturnTransition"/>
+
+        <!-- Reference to a Transition XML resource defining the desired Transition
              used to move Views out of the Window's content Scene when launching a new Activity.
              Corresponds to
              {@link android.view.Window#setExitTransition(android.transition.Transition)}. -->
         <attr name="windowExitTransition"/>
 
-        <!-- Reference to a TransitionManager XML resource defining the desired Transition
+        <!-- Reference to a Transition XML resource defining the desired Transition
+             used to move Views in to the scene when returning from a previously-started Activity.
+             Corresponds to
+             {@link android.view.Window#setReenterTransition(android.transition.Transition)}. -->
+        <attr name="windowReenterTransition"/>
+
+        <!-- Reference to a Transition XML resource defining the desired Transition
              used to move shared elements transferred into the Window's initial content Scene.
              Corresponds to {@link android.view.Window#setSharedElementEnterTransition(
              android.transition.Transition)}. -->
         <attr name="windowSharedElementEnterTransition"/>
 
-        <!-- Reference to a TransitionManager XML resource defining the desired Transition
+        <!-- Reference to a Transition XML resource defining the desired Transition
+             used to move shared elements transferred back to a calling Activity.
+             Corresponds to {@link android.view.Window#setSharedElementReturnTransition(
+             android.transition.Transition)}. -->
+        <attr name="windowSharedElementReturnTransition"/>
+
+        <!-- Reference to a Transition XML resource defining the desired Transition
              used when starting a new Activity to move shared elements prior to transferring
              to the called Activity.
              Corresponds to {@link android.view.Window#setSharedElementExitTransition(
              android.transition.Transition)}. -->
         <attr name="windowSharedElementExitTransition"/>
+
+        <!-- Reference to a Transition XML resource defining the desired Transition
+             used for shared elements transferred back to a calling Activity.
+             Corresponds to {@link android.view.Window#setSharedElementReenterTransition(
+             android.transition.Transition)}. -->
+        <attr name="windowSharedElementReenterTransition"/>
 
 
         <!-- Flag indicating whether this Window's transition should overlap with
@@ -3760,6 +3784,8 @@
         <attr name="elegantTextHeight" format="boolean" />
         <!-- Text letter-spacing. -->
         <attr name="letterSpacing" format="float" />
+        <!-- Font feature settings. -->
+        <attr name="fontFeatureSettings" format="string" />
     </declare-styleable>
     <declare-styleable name="TextClock">
         <!-- Specifies the formatting pattern used to show the time and/or date
@@ -4055,6 +4081,8 @@
         <attr name="elegantTextHeight" />
         <!-- Text letter-spacing. -->
         <attr name="letterSpacing" />
+        <!-- Font feature settings. -->
+        <attr name="fontFeatureSettings" />
     </declare-styleable>
     <declare-styleable name="TextViewAppearance">
         <!-- Base text color, typeface, size, and style. -->
@@ -4215,12 +4243,10 @@
 
     <declare-styleable name="DatePicker">
         <!-- The first year (inclusive), for example "1940".
-             {@deprecated Use minDate instead.}
-         -->
+             {@deprecated Use minDate instead.} -->
         <attr name="startYear" format="integer" />
         <!-- The last year (inclusive), for example "2010".
-             {@deprecated Use maxDate instead.}
-         -->
+             {@deprecated Use maxDate instead.} -->
         <attr name="endYear" format="integer" />
         <!-- Whether the spinners are shown. -->
         <attr name="spinnersShown" format="boolean" />
@@ -4236,24 +4262,32 @@
         <attr name="legacyLayout" />
         <!-- @hide Enables or disable the use of the legacy layout for the DatePicker. -->
         <attr name="legacyMode" />
-        <!-- The background color for the date selector 's day of week of the non legacy DatePicker. -->
-        <attr name="dateSelectorDayOfWeekBackgroundColor" format="color|reference" />
-        <!-- The text color for the date selector's day of week of the non legacy DatePicker. -->
-        <attr name="dateSelectorDayOfWeekTextAppearance" format="reference" />
-        <!-- The background color for the date selector of the non legacy DatePicker. -->
-        <attr name="dateSelectorBackgroundColor" format="color|reference" />
-        <!-- The month's text appearance in the date selector of the non legacy DatePicker. -->
-        <attr name="dateSelectorMonthTextAppearance" format="reference" />
-        <!-- The day of month's text appearance in the date selector of the non legacy DatePicker. -->
-        <attr name="dateSelectorDayOfMonthTextAppearance" format="reference" />
-        <!-- The year's text appearance in the date selector of the non legacy DatePicker. -->
-        <attr name="dateSelectorYearTextAppearance" format="reference" />
-        <!-- The list year's text appearance in the list of the non legacy DatePicker. -->
-        <attr name="dateSelectorYearListItemTextAppearance" format="reference" />
-        <!-- The list year's selected circle color in the list of the non legacy DatePicker. -->
-        <attr name="dateSelectorYearListSelectedCircleColor" format="color|reference" />
-        <!-- The text color list of the calendar of the non legacy DatePicker. -->
-        <attr name="calendarTextColor" format="color|reference" />
+        <!-- The background color for the date selector 's day of week. -->
+        <attr name="dayOfWeekBackgroundColor" format="color" />
+        <!-- The text color for the date selector's day of week. -->
+        <attr name="dayOfWeekTextAppearance" format="reference" />
+        <!-- The month's text appearance in the date selector. -->
+        <attr name="headerMonthTextAppearance" format="reference" />
+        <!-- The day of month's text appearance in the date selector. -->
+        <attr name="headerDayOfMonthTextAppearance" format="reference" />
+        <!-- The year's text appearance in the date selector. -->
+        <attr name="headerYearTextAppearance" format="reference" />
+        <!-- The background color for the date selector. -->
+        <attr name="headerBackgroundColor" />
+        <!-- @hide The selected text color for the date selector. Used as a
+             backup if the text appearance does not explicitly have a color
+             set for the selected state. -->
+        <attr name="headerSelectedTextColor" />
+        <!-- The list year's text appearance in the list. -->
+        <attr name="yearListItemTextAppearance" format="reference" />
+        <!-- The list year's selected circle color in the list. -->
+        <attr name="yearListSelectorColor" format="color" />
+        <!-- The text color list of the calendar. -->
+        <attr name="calendarTextColor" format="color" />
+        <!-- @hide The selected text color for the calendar. Used as a backup
+             if the text color does not explicitly have a color set for the
+             selected state. -->
+        <attr name="calendarSelectedTextColor" format="color" />
     </declare-styleable>
 
     <declare-styleable name="TwoLineListItem">
@@ -4533,8 +4567,9 @@
         <attr name="headerAmPmTextAppearance" format="reference" />
         <!-- The text appearance for the time header of the TimePicker. -->
         <attr name="headerTimeTextAppearance" format="reference" />
-        <!-- The text color for selected time header of the TimePicker. This
-             will override the value from the text appearance. -->
+        <!-- @hide The text color for selected time header of the TimePicker.
+             This will override the value from the text appearance if it does
+             not explicitly have a color set for the selected state. -->
         <attr name="headerSelectedTextColor" format="color" />
         <!-- The background color for the header of the TimePicker. -->
         <attr name="headerBackgroundColor" format="color" />
@@ -4544,9 +4579,11 @@
         <attr name="numbersBackgroundColor" format="color" />
         <!-- The color for the AM/PM selectors of the TimePicker. -->
         <attr name="amPmTextColor" format="color" />
-        <!-- The background color for the AM/PM selectors of the TimePicker when unselected. -->
-        <attr name="amPmUnselectedBackgroundColor" format="color" />
-        <!-- The background color for the AM/PM selectors of the TimePicker when selected. -->
+        <!-- The background color state list for the AM/PM selectors of the TimePicker. -->
+        <attr name="amPmBackgroundColor" format="color" />
+        <!-- @hide The background color for the AM/PM selectors of the
+             TimePicker when selected. Used if the background color does not
+             explicitly have a color set for the selected state. -->
         <attr name="amPmSelectedBackgroundColor" format="color" />
         <!-- The color for the hours/minutes selector of the TimePicker. -->
         <attr name="numbersSelectorColor" format="color" />
@@ -5173,8 +5210,6 @@
         <attr name="trimPathEnd" format="float" />
         <!-- Shift trim region (allows visible region to include the start and end) from 0 to 1  -->
         <attr name="trimPathOffset" format="float" />
-        <!-- TODO: Remove this. Path will set the current clip path -->
-        <attr name="clipToPath" format="boolean" />
         <!-- sets the linecap for a stroked path -->
         <attr name="strokeLineCap" format="enum">
             <enum name="butt" value="0"/>
@@ -5458,14 +5493,14 @@
          described here. -->
     <declare-styleable name="Slide">
         <attr name="slideEdge">
+            <!-- Slide to and from the left edge of the Scene. -->
+            <enum name="left" value="0x03" />
+            <!-- Slide to and from the top edge of the Scene. -->
+            <enum name="top" value="0x30" />
+            <!-- Slide to and from the right edge of the Scene. -->
+            <enum name="right" value="0x05" />
             <!-- Slide to and from the bottom edge of the Scene. -->
-            <enum name="left" value="0" />
-            <!-- Slide to and from the bottom edge of the Scene. -->
-            <enum name="top" value="1" />
-            <!-- Slide to and from the bottom edge of the Scene. -->
-            <enum name="right" value="2" />
-            <!-- Slide to and from the bottom edge of the Scene. -->
-            <enum name="bottom" value="3" />
+            <enum name="bottom" value="0x50" />
         </attr>
     </declare-styleable>
 
@@ -6563,18 +6598,19 @@
         <attr name="settingsActivity" />
     </declare-styleable>
 
-    <!-- Use <code>trust-agent</code> as the root tag of the XML resource that
+    <!-- @SystemApi Use <code>trust-agent</code> as the root tag of the XML resource that
          describes an {@link android.service.trust.TrustAgentService}, which is
          referenced from its {@link android.service.trust.TrustAgentService#TRUST_AGENT_META_DATA}
-         meta-data entry.  Described here are the attributes that can be included in that tag. -->
+         meta-data entry.  Described here are the attributes that can be included in that tag.
+         @hide -->
     <declare-styleable name="TrustAgent">
-        <!-- Component name of an activity that allows the user to modify
-             the settings for this trust agent. -->
+        <!-- @SystemApi Component name of an activity that allows the user to modify
+             the settings for this trust agent. @hide -->
         <attr name="settingsActivity" />
-        <!-- Title for a preference that allows that user to launch the
-             activity to modify trust agent settings. -->
+        <!-- @SystemApi Title for a preference that allows that user to launch the
+             activity to modify trust agent settings. @hide -->
         <attr name="title" />
-        <!-- Summary for the same preference as the title. -->
+        <!-- @SystemApi Summary for the same preference as the title. @hide -->
         <attr name="summary" />
     </declare-styleable>
 
@@ -7227,7 +7263,9 @@
         <!-- Component name of an activity that allows the user to modify
              the settings for this service. -->
         <attr name="settingsActivity" />
-        <!-- Type of this service. -->
+        <!-- Component name of an xml file that describes the structure of TV content ratings that
+             this service uses. -->
+        <attr name="contentRatingSystemXml" format="reference" />
     </declare-styleable>
 
     <declare-styleable name="ResolverDrawerLayout">

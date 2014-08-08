@@ -4,6 +4,7 @@ android.app.action.SET_NEW_PASSWORD
 android.app.action.START_ENCRYPTION
 android.bluetooth.adapter.action.REQUEST_DISCOVERABLE
 android.bluetooth.adapter.action.REQUEST_ENABLE
+android.content.pm.action.SESSION_DETAILS
 android.intent.action.ALL_APPS
 android.intent.action.ANSWER
 android.intent.action.APP_ERROR

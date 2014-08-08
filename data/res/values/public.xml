@@ -2129,7 +2129,7 @@
   <public type="attr" name="trimPathOffset" />
   <public type="attr" name="strokeLineCap" />
   <public type="attr" name="strokeLineJoin" />
-  <public type="attr" name="clipToPath" />
+  <public type="attr" name="strokeMiterLimit" />
   <public type="attr" name="requiredForProfile"/>
   <public type="attr" name="colorControlNormal" />
   <public type="attr" name="colorControlActivated" />
@@ -2237,38 +2237,38 @@
   <public type="attr" name="windowElevation" />
   <public type="attr" name="launchTaskBehindBackgroundAnimation" />
   <public type="attr" name="launchTaskBehindSourceAnimation" />
-  <!-- Attribute specified in a restriction entry to denote the type of restriction. -->
   <public type="attr" name="restrictionType" />
-  <!-- For the DatePicker -->
-  <public type="attr" name="dateSelectorDayOfWeekBackgroundColor" />
-  <public type="attr" name="dateSelectorDayOfWeekTextAppearance" />
-  <public type="attr" name="dateSelectorBackgroundColor" />
-  <public type="attr" name="dateSelectorMonthTextAppearance" />
-  <public type="attr" name="dateSelectorDayOfMonthTextAppearance" />
-  <public type="attr" name="dateSelectorYearTextAppearance" />
-  <public type="attr" name="dateSelectorYearListItemTextAppearance" />
-  <public type="attr" name="dateSelectorYearListSelectedCircleColor" />
+  <public type="attr" name="dayOfWeekBackgroundColor" />
+  <public type="attr" name="dayOfWeekTextAppearance" />
+  <public type="attr" name="headerMonthTextAppearance" />
+  <public type="attr" name="headerDayOfMonthTextAppearance" />
+  <public type="attr" name="headerYearTextAppearance" />
+  <public type="attr" name="yearListItemTextAppearance" />
+  <public type="attr" name="yearListSelectorColor" />
   <public type="attr" name="calendarTextColor" />
   <public type="attr" name="recognitionService" />
-  <!-- For the TimePicker -->
   <public type="attr" name="timePickerStyle" />
   <public type="attr" name="timePickerDialogTheme" />
   <public type="attr" name="headerTimeTextAppearance" />
   <public type="attr" name="headerAmPmTextAppearance" />
-  <public type="attr" name="headerSelectedTextColor" />
   <public type="attr" name="headerBackgroundColor" />
   <public type="attr" name="numbersTextColor" />
   <public type="attr" name="numbersBackgroundColor" />
   <public type="attr" name="numbersSelectorColor" />
   <public type="attr" name="amPmTextColor" />
-  <public type="attr" name="amPmUnselectedBackgroundColor" />
-  <public type="attr" name="amPmSelectedBackgroundColor" />
+  <public type="attr" name="amPmBackgroundColor" />
   <public type="attr" name="searchKeyphraseRecognitionFlags" />
   <public type="attr" name="checkMarkTint" />
   <public type="attr" name="checkMarkTintMode" />
   <public type="attr" name="popupTheme" />
   <public type="attr" name="toolbarStyle" />
   <public type="attr" name="windowClipToOutline" />
+  <public type="attr" name="datePickerDialogTheme" />
+  <public type="attr" name="showText" />
+  <public type="attr" name="windowReturnTransition" />
+  <public type="attr" name="windowReenterTransition" />
+  <public type="attr" name="windowSharedElementReturnTransition" />
+  <public type="attr" name="windowSharedElementReenterTransition" />
 
   <public-padding type="dimen" name="l_resource_pad" end="0x01050010" />
 
@@ -2514,6 +2514,14 @@
   <public type="style" name="Widget.Material.Button.Borderless.Colored" />
   <public type="style" name="Widget.Material.Light.Button.Borderless.Colored" />
 
+  <public-padding type="string" name="l_resource_pad" end="0x01040030" />
+
+  <public type="string" name="config_webSettingsDefaultTextEncoding" />
+
+  <public-padding type="array" name="l_resource_pad" end="0x01070020" />
+
+  <public type="array" name="config_keySystemUuidMapping" />
+
   <public-padding type="interpolator" name="l_resource_pad" end="0x010c0010" />
 
   <public type="style" name="Theme.Leanback.FormWizard"/>
@@ -2547,4 +2555,11 @@
   <!-- A transition that moves views in or out of the scene to or from the left edge when
        a view visibility changes. -->
   <public type="transition" name="slide_left"/>
+
+  <!-- WebView error page for when the load fails. @hide @SystemApi -->
+  <public type="raw" name="loaderror" id="0x01100000"/>
+  <!-- WebView error page for when domain lookup fails. @hide @SystemApi -->
+  <public type="raw" name="nodomain"/>
+
+  <public type="attr" name="contentRatingSystemXml"/>
 </resources>

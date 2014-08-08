@@ -356,6 +356,7 @@
   <java-symbol type="string" name="addToDictionary" />
   <java-symbol type="string" name="action_bar_home_description" />
   <java-symbol type="string" name="action_bar_up_description" />
+  <java-symbol type="string" name="activity_resolver_work_profiles_support" />
   <java-symbol type="string" name="app_running_notification_title" />
   <java-symbol type="string" name="app_running_notification_text" />
   <java-symbol type="string" name="delete" />
@@ -501,7 +502,6 @@
   <java-symbol type="string" name="db_default_sync_mode" />
   <java-symbol type="string" name="db_wal_sync_mode" />
   <java-symbol type="string" name="decline" />
-  <java-symbol type="string" name="default_text_encoding" />
   <java-symbol type="string" name="description_target_unlock_tablet" />
   <java-symbol type="string" name="display_manager_built_in_display_name" />
   <java-symbol type="string" name="display_manager_hdmi_display_name" />
@@ -1137,6 +1137,7 @@
   <java-symbol type="drawable" name="cling_bg" />
   <java-symbol type="drawable" name="ic_corp_badge" />
   <java-symbol type="drawable" name="ic_corp_icon_badge" />
+  <java-symbol type="drawable" name="ic_corp_icon" />
 
   <java-symbol type="drawable" name="sim_light_blue" />
   <java-symbol type="drawable" name="sim_light_green" />
@@ -1194,6 +1195,7 @@
   <java-symbol type="layout" name="icon_menu_layout" />
   <java-symbol type="layout" name="input_method" />
   <java-symbol type="layout" name="input_method_extract_view" />
+  <java-symbol type="layout" name="input_method_switch_item" />
   <java-symbol type="layout" name="input_method_switch_dialog_title" />
   <java-symbol type="layout" name="js_prompt" />
   <java-symbol type="layout" name="list_content_simple" />
@@ -1258,6 +1260,7 @@
   <java-symbol type="xml" name="audio_assets" />
   <java-symbol type="xml" name="global_keys" />
   <java-symbol type="xml" name="default_zen_mode_config" />
+  <java-symbol type="xml" name="tv_content_rating_systems" />
 
   <java-symbol type="raw" name="accessibility_gestures" />
   <java-symbol type="raw" name="incognito_mode_start_page" />
@@ -1837,6 +1840,7 @@
   <java-symbol type="attr" name="actionModeWebSearchDrawable" />
   <java-symbol type="string" name="websearch" />
   <java-symbol type="drawable" name="ic_media_video_poster" />
+  <java-symbol type="string" name="config_webViewPackageName" />
 
   <!-- From SubtitleView -->
   <java-symbol type="dimen" name="subtitle_corner_radius" />
@@ -1844,20 +1848,7 @@
   <java-symbol type="dimen" name="subtitle_shadow_offset" />
   <java-symbol type="dimen" name="subtitle_outline_width" />
 
-  <!-- From the new TimePicker and DatePicker -->
-  <java-symbol type="attr" name="timePickerDialogTheme" />
-  <java-symbol type="attr" name="headerSelectedTextColor" />
-  <java-symbol type="attr" name="numbersTextColor" />
-  <java-symbol type="attr" name="numbersBackgroundColor" />
-  <java-symbol type="attr" name="amPmTextColor" />
-  <java-symbol type="attr" name="amPmUnselectedBackgroundColor" />
-  <java-symbol type="attr" name="amPmSelectedBackgroundColor" />
-  <java-symbol type="attr" name="numbersSelectorColor" />
   <java-symbol type="attr" name="nestedScrollingEnabled" />
-  <java-symbol type="attr" name="datePickerDialogTheme" />
-  <java-symbol type="attr" name="datePickerHeaderSelectorBackgroundColor" />
-  <java-symbol type="attr" name="datePickerHeaderListYearLabelCircleBackgroundColor" />
-  <java-symbol type="attr" name="calendarTextColor" />
 
   <java-symbol type="style" name="TextAppearance.Holo.TimePicker.TimeLabel" />
 
@@ -1904,6 +1895,7 @@
   <java-symbol type="string" name="timepicker_numbers_radius_multiplier_normal" />
   <java-symbol type="string" name="timepicker_transition_mid_radius_multiplier" />
   <java-symbol type="string" name="timepicker_transition_end_radius_multiplier" />
+  <java-symbol type="string" name="battery_saver_description" />
 
   <java-symbol type="string" name="item_is_selected" />
   <java-symbol type="string" name="day_of_week_label_typeface" />
@@ -1941,7 +1933,6 @@
   <java-symbol type="array" name="config_calendarDateVibePattern" />
 
   <!-- From various Material changes -->
-  <java-symbol type="attr" name="toolbarStyle" />
   <java-symbol type="attr" name="titleTextAppearance" />
   <java-symbol type="attr" name="subtitleTextAppearance" />
   <java-symbol type="attr" name="windowActionBarFullscreenDecorLayout" />
@@ -1975,4 +1966,12 @@
   <java-symbol type="attr" name="lightRadius" />
   <java-symbol type="attr" name="ambientShadowAlpha" />
   <java-symbol type="attr" name="spotShadowAlpha" />
+  <java-symbol type="array" name="config_cdma_home_system" />
+  <java-symbol type="attr" name="headerSelectedTextColor" />
+  <java-symbol type="attr" name="amPmSelectedBackgroundColor" />
+
+  <!--From SmsMessage-->
+  <!--Support decoding the user data payload as pack GSM 8-bit (a GSM alphabet
+     string that's stored in 8-bit unpacked format) characters.-->
+  <java-symbol type="bool" name="config_sms_decode_gsm_8bit_data" />
 </resources>

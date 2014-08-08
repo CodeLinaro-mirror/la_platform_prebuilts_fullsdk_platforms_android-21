@@ -65,6 +65,7 @@
              or a fraction of the screen size in that dimension. -->
         <attr name="windowFixedHeightMajor" format="dimension|fraction" />
 
+        <attr name="android:windowIsFloating" />
 
         <!-- =================== -->
         <!-- Action bar styles   -->
@@ -202,6 +203,11 @@
         <attr name="popupMenuStyle" format="reference"/>
         <!-- Default PopupWindow style. -->
         <attr name="popupWindowStyle" format="reference" />
+
+        <!-- EditText text foreground color. -->
+        <attr name="editTextColor" format="reference|color" />
+        <!-- EditText background drawable. -->
+        <attr name="editTextBackground" format="reference" />
 
         <!-- ============================ -->
         <!-- SearchView styles and assets -->
@@ -371,6 +377,9 @@
         <attr name="contentInsetRight" format="dimension"/>
         <!-- Elevation for the action bar itself -->
         <attr name="elevation" format="dimension" />
+        <!-- Reference to a theme that should be used to inflate popups
+             shown by widgets in the action bar. -->
+        <attr name="popupTheme" format="reference" />
     </declare-styleable>
 
     <!-- Valid LayoutParams for views placed in the action bar as custom views. -->
@@ -703,6 +712,9 @@
             <flag name="bottom" value="0x50" />
         </attr>
         <attr name="collapseIcon" format="reference" />
+        <!-- Reference to a theme that should be used to inflate popups
+             shown by widgets in the toolbar. -->
+        <attr name="popupTheme" />
     </declare-styleable>
 
     <declare-styleable name="PopupWindowBackgroundState">
