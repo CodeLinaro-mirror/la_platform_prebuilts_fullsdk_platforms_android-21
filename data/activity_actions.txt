@@ -112,8 +112,10 @@ android.settings.SETTINGS
 android.settings.SHOW_REGULATORY_INFO
 android.settings.SOUND_SETTINGS
 android.settings.SYNC_SETTINGS
+android.settings.USAGE_ACCESS_SETTINGS
 android.settings.USER_DICTIONARY_SETTINGS
 android.settings.VOICE_CONTROL_AIRPLANE_MODE
+android.settings.VOICE_INPUT_SETTINGS
 android.settings.WIFI_IP_SETTINGS
 android.settings.WIFI_SETTINGS
 android.settings.WIRELESS_SETTINGS

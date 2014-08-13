@@ -62,6 +62,7 @@ android.intent.action.EXTERNAL_APPLICATIONS_UNAVAILABLE
 android.intent.action.FETCH_VOICEMAIL
 android.intent.action.GTALK_CONNECTED
 android.intent.action.GTALK_DISCONNECTED
+android.intent.action.HDMI_AUDIO_PLUG
 android.intent.action.HEADSET_PLUG
 android.intent.action.INPUT_METHOD_CHANGED
 android.intent.action.LOCALE_CHANGED
