@@ -482,7 +482,7 @@
         <!-- TODO: <item name="colorButtonNormal">@color/btn_default_material_dark</item>-->
     </style>
 
-    <style name="Base.V7.Theme.AppCompat.Light.Dialog" parent="Base.V7.Theme.AppCompat.Light.Dialog" />
+    <style name="Base.V7.Theme.AppCompat.Light.Dialog" parent="Platform.AppCompat.Light.Dialog" />
 
     <style name="Base.Theme.AppCompat.Dialog" parent="Base.V7.Theme.AppCompat.Dialog" />
 
