@@ -14,7 +14,6 @@ android.intent.action.BUG_REPORT
 android.intent.action.CALL
 android.intent.action.CALL_BUTTON
 android.intent.action.CHOOSER
-android.intent.action.CONFIRM_DEVICE_CREDENTIAL
 android.intent.action.CREATE_DOCUMENT
 android.intent.action.CREATE_LIVE_FOLDER
 android.intent.action.CREATE_SHORTCUT

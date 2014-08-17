@@ -88,9 +88,9 @@ RobotoCondensed-Italic.ttf
 RobotoCondensed-Light.ttf
 RobotoCondensed-LightItalic.ttf
 RobotoCondensed-Regular.ttf
-NanumGothic.ttf
-DroidSansFallback.ttf
 fallback_fonts.xml
 fonts.xml
 system_fonts.xml
 vendor_fonts.xml
+NanumGothic.ttf
+DroidSansFallback.ttf
