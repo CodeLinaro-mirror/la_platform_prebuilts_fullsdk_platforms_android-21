@@ -8,10 +8,8 @@ DancingScript-Bold.ttf
 DancingScript-Regular.ttf
 DroidSans-Bold.ttf
 DroidSans.ttf
-DroidSansFallback.ttf
 DroidSansMono.ttf
 MTLmr3m.ttf
-NanumGothic.ttf
 NotoColorEmoji.ttf
 NotoNaskh-Bold.ttf
 NotoNaskh-Regular.ttf
@@ -23,6 +21,8 @@ NotoSansBengali-Bold.ttf
 NotoSansBengali-Regular.ttf
 NotoSansBengaliUI-Bold.ttf
 NotoSansBengaliUI-Regular.ttf
+NotoSansCanadianAboriginal-Regular.ttf
+NotoSansCherokee-Regular.ttf
 NotoSansDevanagari-Bold.ttf
 NotoSansDevanagari-Regular.ttf
 NotoSansDevanagariUI-Bold.ttf
@@ -31,6 +31,14 @@ NotoSansEthiopic-Bold.ttf
 NotoSansEthiopic-Regular.ttf
 NotoSansGeorgian-Bold.ttf
 NotoSansGeorgian-Regular.ttf
+NotoSansGujarati-Bold.ttf
+NotoSansGujarati-Regular.ttf
+NotoSansGujaratiUI-Bold.ttf
+NotoSansGujaratiUI-Regular.ttf
+NotoSansGurmukhi-Bold.ttf
+NotoSansGurmukhi-Regular.ttf
+NotoSansGurmukhiUI-Bold.ttf
+NotoSansGurmukhiUI-Regular.ttf
 NotoSansHebrew-Bold.ttf
 NotoSansHebrew-Regular.ttf
 NotoSansKannada-Bold.ttf
@@ -53,6 +61,8 @@ NotoSansMyanmar-Bold.ttf
 NotoSansMyanmar-Regular.ttf
 NotoSansMyanmarUI-Bold.ttf
 NotoSansMyanmarUI-Regular.ttf
+NotoSansSinhala-Bold.ttf
+NotoSansSinhala-Regular.ttf
 NotoSansSymbols-Regular-Subsetted.ttf
 NotoSansTamil-Bold.ttf
 NotoSansTamil-Regular.ttf
@@ -66,6 +76,7 @@ NotoSansThai-Bold.ttf
 NotoSansThai-Regular.ttf
 NotoSansThaiUI-Bold.ttf
 NotoSansThaiUI-Regular.ttf
+NotoSansYi-Regular.ttf
 NotoSerif-Bold.ttf
 NotoSerif-BoldItalic.ttf
 NotoSerif-Italic.ttf
