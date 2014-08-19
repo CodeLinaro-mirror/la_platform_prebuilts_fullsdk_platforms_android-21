@@ -1,4 +1,5 @@
-android.app.action.ACTION_LOCK_TASK_CHANGED
+android.app.action.ACTION_LOCK_TASK_ENTERING
+android.app.action.ACTION_LOCK_TASK_EXITING
 android.app.action.ACTION_PASSWORD_CHANGED
 android.app.action.ACTION_PASSWORD_EXPIRING
 android.app.action.ACTION_PASSWORD_FAILED
