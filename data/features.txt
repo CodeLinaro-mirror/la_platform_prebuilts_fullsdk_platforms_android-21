@@ -55,6 +55,7 @@ android.software.device_admin
 android.software.home_screen
 android.software.input_methods
 android.software.leanback
+android.software.live_tv
 android.software.live_wallpaper
 android.software.managed_profiles
 android.software.print
