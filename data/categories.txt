@@ -28,4 +28,3 @@ android.intent.category.OPENABLE
 android.intent.category.PREFERENCE
 android.intent.category.SELECTED_ALTERNATIVE
 android.intent.category.TAB
-android.intent.category.VOICE

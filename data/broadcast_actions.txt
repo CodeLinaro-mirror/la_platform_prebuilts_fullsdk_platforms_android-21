@@ -63,7 +63,7 @@ android.intent.action.EXTERNAL_APPLICATIONS_UNAVAILABLE
 android.intent.action.FETCH_VOICEMAIL
 android.intent.action.GTALK_CONNECTED
 android.intent.action.GTALK_DISCONNECTED
-android.intent.action.HDMI_AUDIO_PLUG
+android.intent.action.HEADSET_PLUG
 android.intent.action.HEADSET_PLUG
 android.intent.action.INPUT_METHOD_CHANGED
 android.intent.action.LOCALE_CHANGED
@@ -113,6 +113,7 @@ android.media.RINGER_MODE_CHANGED
 android.media.SCO_AUDIO_STATE_CHANGED
 android.media.VIBRATE_SETTING_CHANGED
 android.media.action.CLOSE_AUDIO_EFFECT_CONTROL_SESSION
+android.media.action.HDMI_AUDIO_PLUG
 android.media.action.OPEN_AUDIO_EFFECT_CONTROL_SESSION
 android.net.conn.BACKGROUND_DATA_SETTING_CHANGED
 android.net.conn.CONNECTIVITY_CHANGE
