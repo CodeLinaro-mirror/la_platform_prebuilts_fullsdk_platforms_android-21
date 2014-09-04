@@ -514,8 +514,8 @@
         <!-- Flag indicating whether this Window's transition should overlap with
              the exiting transition of the called Activity when the called Activity
              finishes. Corresponds to
-             {@link android.view.Window#setAllowReturnTransitionOverlap(boolean)}. -->
-        <attr name="windowAllowReturnTransitionOverlap" format="boolean"/>
+             {@link android.view.Window#setAllowExitTransitionOverlap(boolean)}. -->
+        <attr name="windowAllowExitTransitionOverlap" format="boolean"/>
 
         <!-- Indicates whether or not shared elements should use an overlay
              during transitions. The default value is true. -->
@@ -1726,34 +1726,6 @@
         <enum name="KEYCODE_LAST_CHANNEL" value="229" />
         <enum name="KEYCODE_TV_DATA_SERVICE" value="230" />
         <enum name="KEYCODE_VOICE_ASSIST" value="231" />
-        <enum name="KEYCODE_TV_RADIO_SERVICE" value="232" />
-        <enum name="KEYCODE_TV_TELETEXT" value="233" />
-        <enum name="KEYCODE_TV_NUMBER_ENTRY" value="234" />
-        <enum name="KEYCODE_TV_TERRESTRIAL_ANALOG" value="235" />
-        <enum name="KEYCODE_TV_TERRESTRIAL_DIGITAL" value="236" />
-        <enum name="KEYCODE_TV_SATELLITE" value="237" />
-        <enum name="KEYCODE_TV_SATELLITE_BS" value="238" />
-        <enum name="KEYCODE_TV_SATELLITE_CS" value="239" />
-        <enum name="KEYCODE_TV_SATELLITE_SERVICE" value="240" />
-        <enum name="KEYCODE_TV_NETWORK" value="241" />
-        <enum name="KEYCODE_TV_ANTENNA_CABLE" value="242" />
-        <enum name="KEYCODE_TV_INPUT_HDMI_1" value="243" />
-        <enum name="KEYCODE_TV_INPUT_HDMI_2" value="244" />
-        <enum name="KEYCODE_TV_INPUT_HDMI_3" value="245" />
-        <enum name="KEYCODE_TV_INPUT_HDMI_4" value="246" />
-        <enum name="KEYCODE_TV_INPUT_COMPOSITE_1" value="247" />
-        <enum name="KEYCODE_TV_INPUT_COMPOSITE_2" value="248" />
-        <enum name="KEYCODE_TV_INPUT_COMPONENT_1" value="249" />
-        <enum name="KEYCODE_TV_INPUT_COMPONENT_2" value="250" />
-        <enum name="KEYCODE_TV_INPUT_VGA_1" value="251" />
-        <enum name="KEYCODE_TV_AUDIO_DESCRIPTION" value="252" />
-        <enum name="KEYCODE_TV_AUDIO_DESCRIPTION_MIX_UP" value="253" />
-        <enum name="KEYCODE_TV_AUDIO_DESCRIPTION_MIX_DOWN" value="254" />
-        <enum name="KEYCODE_TV_ZOOM_MODE" value="255" />
-        <enum name="KEYCODE_TV_CONTENTS_MENU" value="256" />
-        <enum name="KEYCODE_TV_MEDIA_CONTEXT_MENU" value="257" />
-        <enum name="KEYCODE_TV_TIMER_PROGRAMMING" value="258" />
-        <enum name="KEYCODE_HELP" value="259" />
     </attr>
 
     <!-- ***************************************************************** -->
@@ -1881,8 +1853,8 @@
         <!-- Flag indicating whether this Window's transition should overlap with
              the exiting transition of the called Activity when the called Activity
              finishes. Corresponds to
-             {@link android.view.Window#setAllowReturnTransitionOverlap(boolean)}. -->
-        <attr name="windowAllowReturnTransitionOverlap"/>
+             {@link android.view.Window#setAllowExitTransitionOverlap(boolean)}. -->
+        <attr name="windowAllowExitTransitionOverlap"/>
 
         <!-- Indicates whether or not shared elements should use an overlay
              during transitions. The default value is true. -->
@@ -1949,8 +1921,6 @@
         <attr name="listItemLayout" format="reference" />
         <attr name="progressLayout" format="reference" />
         <attr name="horizontalProgressLayout" format="reference" />
-        <!-- @hide Whether fullDark, etc. should use default values if null. -->
-        <attr name="needsDefaultBackgrounds" format="boolean" />
     </declare-styleable>
 
     <!-- Fragment animation class attributes. -->
@@ -6657,53 +6627,6 @@
              IDs (through the android:id attribute) instead of tags because
              they are faster and allow for compile-time type checking. -->
         <attr name="tag" />
-
-        <!-- The Transition that will be used to move Views out of the scene when the
-             fragment is removed, hidden, or detached when not popping the back stack.
-             Corresponds to {@link android.app.Fragment#setExitTransition(
-             android.transition.Transition)} -->
-        <attr name="fragmentExitTransition" format="reference"/>
-
-        <!-- The Transition that will be used to move Views into the initial scene.
-             Corresponds to {@link android.app.Fragment#setEnterTransition(
-             android.transition.Transition)} -->
-        <attr name="fragmentEnterTransition" format="reference"/>
-
-        <!-- The Transition that will be used for shared elements transferred into the content
-             Scene.
-             Corresponds to {@link android.app.Fragment#setSharedElementEnterTransition(
-             android.transition.Transition)} -->
-        <attr name="fragmentSharedElementEnterTransition" format="reference"/>
-
-        <!-- The Transition that will be used to move Views out of the scene when the Fragment is
-             preparing to be removed, hidden, or detached because of popping the back stack.
-             Corresponds to {@link android.app.Fragment#setReturnTransition(
-             android.transition.Transition)} -->
-        <attr name="fragmentReturnTransition" format="reference"/>
-
-        <!-- The Transition that will be used for shared elements transferred back during a
-             pop of the back stack. This Transition acts in the leaving Fragment.
-             Corresponds to {@link android.app.Fragment#setSharedElementReturnTransition(
-             android.transition.Transition)} -->
-        <attr name="fragmentSharedElementReturnTransition" format="reference"/>
-
-        <!-- The Transition that will be used to move Views in to the scene when returning due
-             to popping a back stack.
-             Corresponds to {@link android.app.Fragment#setReenterTransition(
-             android.transition.Transition)} -->
-        <attr name="fragmentReenterTransition" format="reference"/>
-
-        <!-- Sets whether the enter and exit transitions should overlap when transitioning
-             forward.
-             Corresponds to {@link android.app.Fragment#setAllowEnterTransitionOverlap(
-             boolean)} -->
-        <attr name="fragmentAllowEnterTransitionOverlap" format="reference"/>
-
-        <!-- Sets whether the enter and exit transitions should overlap when transitioning
-             because of popping the back stack.
-             Corresponds to {@link android.app.Fragment#setAllowReturnTransitionOverlap(
-             boolean)} -->
-        <attr name="fragmentAllowReturnTransitionOverlap" format="reference"/>
     </declare-styleable>
 
     <!-- Use <code>device-admin</code> as the root tag of the XML resource that
@@ -7117,8 +7040,6 @@
         <attr name="backgroundSplit" />
         <!-- Specifies a fixed height for the action mode bar. -->
         <attr name="height" />
-        <!-- Specifies a layout to use for the "close" item at the starting edge. -->
-        <attr name="closeItemLayout" format="reference" />
     </declare-styleable>
 
     <declare-styleable name="SearchView">
@@ -7151,7 +7072,6 @@
         <attr name="queryBackground" format="reference" />
         <!-- Background for the section containing the action (e.g. voice search) -->
         <attr name="submitBackground" format="reference" />
-        <attr name="focusable" />
     </declare-styleable>
 
     <declare-styleable name="Switch">
