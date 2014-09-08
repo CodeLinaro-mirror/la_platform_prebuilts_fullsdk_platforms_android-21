@@ -1,4 +1,5 @@
 android.hardware.audio.low_latency
+android.hardware.audio.output
 android.hardware.bluetooth
 android.hardware.bluetooth_le
 android.hardware.camera
