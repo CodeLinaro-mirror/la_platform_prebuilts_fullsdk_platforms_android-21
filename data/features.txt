@@ -16,6 +16,7 @@ android.hardware.consumerir
 android.hardware.faketouch
 android.hardware.faketouch.multitouch.distinct
 android.hardware.faketouch.multitouch.jazzhand
+android.hardware.gamepad
 android.hardware.location
 android.hardware.location.gps
 android.hardware.location.network
