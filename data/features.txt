@@ -61,6 +61,8 @@ android.software.live_tv
 android.software.live_wallpaper
 android.software.managed_profiles
 android.software.print
+android.software.securely_removes_users
 android.software.sip
 android.software.sip.voip
+android.software.verified_boot
 android.software.webview
