@@ -19,5 +19,7 @@
     <style name="Theme.LeanbackBase" parent="android:Theme.Material.NoActionBar">
         <item name="playbackProgressPrimaryColor">?android:attr/colorAccent</item>
         <item name="playbackControlsIconHighlightColor">?android:attr/colorAccent</item>
+        <item name="defaultBrandColor">?android:attr/colorPrimary</item>
+        <item name="android:colorPrimary">@color/lb_default_brand_color</item>
     </style>
 </resources>
