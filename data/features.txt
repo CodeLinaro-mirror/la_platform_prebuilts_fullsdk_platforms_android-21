@@ -59,7 +59,7 @@ android.software.input_methods
 android.software.leanback
 android.software.live_tv
 android.software.live_wallpaper
-android.software.managed_profiles
+android.software.managed_users
 android.software.print
 android.software.securely_removes_users
 android.software.sip
