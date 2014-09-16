@@ -53,6 +53,7 @@ android.hardware.wifi
 android.hardware.wifi.direct
 android.software.app_widgets
 android.software.backup
+android.software.connectionservice
 android.software.device_admin
 android.software.home_screen
 android.software.input_methods
