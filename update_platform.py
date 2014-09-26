@@ -104,17 +104,17 @@ except:
 
 try:    # make sure we delete the downloaded ZIP
     PLATFORM_DIRS = [
-        ('android-L/data', 'data'),
-        ('android-L/skins', 'skins'),
-        ('android-L/templates', 'templates'),
+        ('android-5.0/data', 'data'),
+        ('android-5.0/skins', 'skins'),
+        ('android-5.0/templates', 'templates'),
     ]
 
     PLATFORM_FILES = [
-        ('android-L/build.prop', 'build.prop'),
-        ('android-L/framework.aidl', 'framework.aidl'),
-        ('android-L/sdk.properties', 'sdk.properties'),
-        ('android-L/source.properties', 'source.properties'),
-        ('android-L/uiautomator.jar', 'uiautomator.jar'),
+        ('android-5.0/build.prop', 'build.prop'),
+        ('android-5.0/framework.aidl', 'framework.aidl'),
+        ('android-5.0/sdk.properties', 'sdk.properties'),
+        ('android-5.0/source.properties', 'source.properties'),
+        ('android-5.0/uiautomator.jar', 'uiautomator.jar'),
     ]
 
     subprocess.check_call(['git', 'add', ANDROID_JAR])
