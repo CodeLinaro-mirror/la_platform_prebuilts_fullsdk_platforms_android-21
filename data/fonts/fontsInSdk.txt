@@ -4,6 +4,7 @@ AndroidClock_Solid.ttf
 CarroisGothicSC-Regular.ttf
 Clockopia.ttf
 ComingSoon.ttf
+CutiveMono.ttf
 DancingScript-Bold.ttf
 DancingScript-Regular.ttf
 DroidSans-Bold.ttf
