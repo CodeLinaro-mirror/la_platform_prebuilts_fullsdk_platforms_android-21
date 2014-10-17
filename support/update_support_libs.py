@@ -107,6 +107,7 @@ try:    # make sure we delete the downloaded ZIP
         ('support/v7/gridlayout', 'gridlayout'),
         ('support/v7/mediarouter', 'mediarouter'),
         ('support/v7/recyclerview', 'recyclerview'),
+        ('support/v7/palette', 'palette'),
         ('support/v13', 'v13'),
         ('support/v17/leanback', 'leanback'),
         ('support/multidex/library', 'multidex'),
